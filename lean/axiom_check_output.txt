@@ -1,0 +1,36 @@
+'Erdos708.farkas_bartl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.lp_round' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.sec1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.ineq1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.star_of_lemma6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.erdos708_of_lemma6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.wr_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.small_N' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1]
+'Erdos708.mid_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos708.large_r' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1]
+'Erdos708.tail_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]
+'Erdos708.lemma6_of_RS' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]
+'Erdos708.erdos708' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ Erdos708.check_ok._native.native_decide.ax_1_1,
+ Erdos708.lcheck_ok._native.native_decide.ax_1_1,
+ Erdos708.pp_sum_1000_q._native.native_decide.ax_1_1,
+ Erdos708.recip_sum_8192_q._native.native_decide.ax_1_1]

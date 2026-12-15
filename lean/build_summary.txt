@@ -1,0 +1,4 @@
+warning: Erdos708/LP.lean:342:19: This simp argument is unused:
+warning: Erdos708/S2Transfer.lean:31:17: Variable name `q` is not explicitly referenced.
+warning: Erdos708/L6Basic.lean:72:29: Variable name `hr` is not explicitly referenced.
+Build completed successfully (8674 jobs).

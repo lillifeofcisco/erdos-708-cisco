@@ -1,0 +1,2 @@
+L=60 N=1728000; labels with big^3>a^2: 0
+pairs=52707361 refined=967096 exact=15644 unresolved=0
